@@ -1,21 +1,21 @@
-# 📇 Agenda de Contatos
+# Agenda de Contatos
 
 Desafio do módulo "Introdução ao Python" da Rocketseat.
 
 Uma agenda de contatos que roda no terminal, permitindo salvar, editar,
 apagar e marcar contatos como favoritos.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- ✅ Menu de opções para o usuário escolher o que fazer
-- ✅ Adicionar um contato (Nome, Telefone, Email, Favorito)
-- ✅ Listar todos os contatos cadastrados
-- ✅ Editar um contato existente
-- ✅ Marcar/desmarcar um contato como favorito
-- ✅ Listar apenas os contatos favoritos
-- ✅ Apagar um contato
+- Menu de opções para o usuário escolher o que fazer
+- Adicionar um contato (Nome, Telefone, Email, Favorito)
+- Listar todos os contatos cadastrados
+- Editar um contato existente
+- Marcar/desmarcar um contato como favorito
+- Listar apenas os contatos favoritos
+- Apagar um contato
 
-## ▶️ Como executar
+## Como executar
 
 Você precisa ter o [Python](https://www.python.org/) instalado.
 
@@ -23,10 +23,10 @@ Você precisa ter o [Python](https://www.python.org/) instalado.
 python Agenda_de_Contatos.py
 ```
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Python
 
 ---
 
-Feito com 💜 por Maria Siqueira
+Feito por Maria Siqueira
